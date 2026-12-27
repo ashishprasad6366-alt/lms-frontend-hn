@@ -16,6 +16,7 @@
     "axios": "^1.21.1",
     "chart.js": "^4.6.2",
     "daisyui": "^5.8.3",
+    "eslint-plugin-simple-import-sort": "^14.0.0",
     "react": "^19.3.1",
     "react-chartjs-2": "^5.3.1",
     "react-dom": "^19.3.1",
